@@ -43,3 +43,7 @@ Auth, Orders, and Notifications migrated from a monolithic Node.js application i
 | **Subnets** | Tasks, RDS, and Redis are in private subnets |
 | **ECR** | 3 private repositories, vulnerability scan on push |
 | **Internal API** | `/internal/*` not routed by ALB, protected by key header |
+
+## License
+
+MIT, see [LICENSE](LICENSE).
