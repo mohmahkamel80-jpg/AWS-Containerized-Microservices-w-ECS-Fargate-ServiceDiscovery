@@ -2,7 +2,7 @@
 
 Auth, Orders, and Notifications migrated from a monolithic Node.js application into three microservices running on **Amazon ECS Fargate**, fronted by a single **Application Load Balancer (ALB)**, discovered internally through **AWS Cloud Map**, with runtime secrets from **AWS Secrets Manager**, shared sessions in **ElastiCache Redis**, distributed tracing via **AWS X-Ray**, and **CodePipeline + CodeDeploy** blue/green deployments.
 
-![Architecture Overview](diagrams/architecture.png)
+![Architecture Overview](architecture/architecture.png)
 
 > **Note:** Save your attached `architecture_2.png` into `diagrams/architecture.png` before pushing to GitHub so it renders directly at the top of this README.
 
