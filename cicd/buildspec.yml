@@ -1,0 +1,32 @@
+version: 0.2
+
+env:
+  variables:
+    AWS_DEFAULT_REGION: "us-east-1"
+    ECR_REGISTRY: "111122223333.dkr.ecr.us-east-1.amazonaws.com"
+
+phases:
+  pre_build:
+    commands:
+      - echo Logging in to Amazon ECR...
+      - aws ecr get-login-password --region $AWS_DEFAULT_REGION | docker login --username AWS --password-stdin $ECR_REGISTRY
+      - IMAGE_TAG=$(echo $CODEBUILD_RESOLVED_SOURCE_VERSION | cut -c 1-7)
+  build:
+    commands:
+      - for svc in auth orders notifications; do
+          echo "Building and testing $svc...";
+          docker build -t $ECR_REGISTRY/shop-$svc:$IMAGE_TAG ./services/$svc;
+          docker tag $ECR_REGISTRY/shop-$svc:$IMAGE_TAG $ECR_REGISTRY/shop-$svc:latest;
+        done
+  post_build:
+    commands:
+      - for svc in auth orders notifications; do
+          docker push $ECR_REGISTRY/shop-$svc:$IMAGE_TAG;
+          docker push $ECR_REGISTRY/shop-$svc:latest;
+        done
+      - echo Emitting appspec and task definition artifacts...
+
+artifacts:
+  files:
+    - cicd/appspec-*.yaml
+    - ecs/*-taskdef.json

@@ -1,0 +1,17 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Node.js
+node_modules/
+npm-debug.log*
+.env
+
+# Terraform / Local secrets
+*.tfstate
+*.tfstate.*
+.terraform/
+*.tfvars
+*.pem

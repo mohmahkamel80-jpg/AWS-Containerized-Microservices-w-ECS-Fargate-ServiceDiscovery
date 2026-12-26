@@ -1,0 +1,75 @@
+{
+  "family": "shop-auth",
+  "networkMode": "awsvpc",
+  "requiresCompatibilities": [
+    "FARGATE"
+  ],
+  "cpu": "512",
+  "memory": "1024",
+  "executionRoleArn": "arn:aws:iam::111122223333:role/ecs-auth-execution-role",
+  "taskRoleArn": "arn:aws:iam::111122223333:role/ecs-xray-task-role",
+  "containerDefinitions": [
+    {
+      "name": "auth",
+      "image": "111122223333.dkr.ecr.us-east-1.amazonaws.com/shop-auth:latest",
+      "essential": true,
+      "portMappings": [
+        {
+          "containerPort": 3000,
+          "protocol": "tcp"
+        }
+      ],
+      "environment": [
+        {
+          "name": "AWS_XRAY_DAEMON_ADDRESS",
+          "value": "127.0.0.1:2000"
+        },
+        {
+          "name": "SERVICE_DISCOVERY_NAMESPACE",
+          "value": "shop.local"
+        }
+      ],
+      "secrets": [
+        {
+          "name": "DB_CREDENTIALS",
+          "valueFrom": "arn:aws:secretsmanager:us-east-1:111122223333:secret:shop/auth/db-creds"
+        },
+        {
+          "name": "REDIS_AUTH_TOKEN",
+          "valueFrom": "arn:aws:secretsmanager:us-east-1:111122223333:secret:shop/redis-token"
+        },
+        {
+          "name": "INTERNAL_API_KEY",
+          "valueFrom": "arn:aws:secretsmanager:us-east-1:111122223333:secret:shop/internal-key"
+        }
+      ],
+      "logConfiguration": {
+        "logDriver": "awslogs",
+        "options": {
+          "awslogs-group": "/ecs/shop-auth",
+          "awslogs-region": "us-east-1",
+          "awslogs-stream-prefix": "ecs"
+        }
+      }
+    },
+    {
+      "name": "xray-daemon",
+      "image": "public.ecr.aws/xray/aws-xray-daemon:latest",
+      "essential": true,
+      "portMappings": [
+        {
+          "containerPort": 2000,
+          "protocol": "udp"
+        }
+      ],
+      "logConfiguration": {
+        "logDriver": "awslogs",
+        "options": {
+          "awslogs-group": "/ecs/shop-auth-xray",
+          "awslogs-region": "us-east-1",
+          "awslogs-stream-prefix": "xray"
+        }
+      }
+    }
+  ]
+}

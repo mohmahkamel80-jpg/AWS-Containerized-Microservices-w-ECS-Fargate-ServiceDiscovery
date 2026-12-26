@@ -1,0 +1,239 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1780" height="1190" viewBox="0 0 1780 1190" font-family="Liberation Sans, Arial, Helvetica, sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
+<defs>
+<marker id="a-main" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#232F3E"/></marker>
+<marker id="a-lan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6B7785"/></marker>
+<marker id="a-tun" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ED7100"/></marker>
+<marker id="a-alt" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8A94A0"/></marker>
+</defs>
+<rect width="1780" height="1190" fill="#ffffff"/>
+<text x="20" y="34" font-size="22" font-weight="bold" fill="#232F3E">Containerized Microservices on ECS Fargate with Service Discovery</text>
+<text x="20" y="56" font-size="13" fill="#687078">Auth, Orders and Notifications behind one ALB, found through Cloud Map, secrets injected at start, shipped by CodePipeline and CodeDeploy blue/green</text>
+<rect x="130" y="70" width="1630" height="830" rx="6" fill="none" stroke="#232F3E" stroke-width="2"/>
+<text x="142" y="92" font-size="15" font-weight="bold" fill="#232F3E">AWS Cloud | us-east-1</text>
+<rect x="148" y="105" width="1272" height="525" rx="6" fill="#ffffff" stroke="#8C4FFF" stroke-width="2"/>
+<g transform="translate(156,110) scale(0.6)"><rect width="40" height="40" rx="5" fill="#8C4FFF"/><g fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M11 27h18a6 6 0 0 0 .8-11.9A8 8 0 0 0 14.4 14 6.5 6.5 0 0 0 11 27z"/></g></g>
+<text x="188" y="127" font-size="13.5" font-weight="bold" fill="#232F3E">VPC 10.0.0.0/16 | 2 Availability Zones</text>
+<rect x="158" y="175" width="232" height="270" rx="4" fill="#E9F3FA" stroke="#147EBA" stroke-width="1.3"/>
+<text x="168" y="192" font-size="11.5" fill="#147EBA">Public subnets</text>
+<rect x="430" y="165" width="720" height="235" rx="6" fill="#FFF8F1" stroke="#ED7100" stroke-width="1.5" stroke-dasharray="7 4"/>
+<g transform="translate(440,171) scale(0.6)"><rect width="40" height="40" rx="5" fill="#ED7100"/><g fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="9" width="10" height="9"/><rect x="22" y="9" width="10" height="9"/><rect x="8" y="22" width="10" height="9"/><rect x="22" y="22" width="10" height="9"/></g></g>
+<text x="470" y="188" font-size="12.5" font-weight="bold" fill="#B85A00">ECS cluster</text>
+<rect x="1170" y="165" width="240" height="215" rx="4" fill="#E9F3FA" stroke="#147EBA" stroke-width="1.3"/>
+<text x="1180" y="182" font-size="11.5" fill="#147EBA">Private data subnets</text>
+<rect x="140" y="655" width="1610" height="235" rx="8" fill="#F7F9FA" stroke="#8C98A4" stroke-width="1.3" stroke-dasharray="7 5"/>
+<text x="152" y="677" font-size="13" font-weight="bold" fill="#545B64">CI/CD: build once, deploy blue/green</text>
+<path d="M120,310 L169,310" fill="none" stroke="#232F3E" stroke-width="2.5" marker-end="url(#a-main)" stroke-linejoin="round"/>
+<path d="M274,273 L274,150 L1020,150" fill="none" stroke="#232F3E" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M560,150 L560,253" fill="none" stroke="#232F3E" stroke-width="2.5" marker-end="url(#a-main)" stroke-linejoin="round"/>
+<path d="M790,150 L790,253" fill="none" stroke="#232F3E" stroke-width="2.5" marker-end="url(#a-main)" stroke-linejoin="round"/>
+<path d="M1020,150 L1020,253" fill="none" stroke="#232F3E" stroke-width="2.5" marker-end="url(#a-main)" stroke-linejoin="round"/>
+<path d="M790,327 L790,433" fill="none" stroke="#232F3E" stroke-width="2.5" marker-end="url(#a-main)" stroke-linejoin="round"/>
+<path d="M685,470 L560,470 L560,327" fill="none" stroke="#232F3E" stroke-width="2.5" marker-end="url(#a-main)" stroke-linejoin="round"/>
+<path d="M895,470 L1020,470 L1020,327" fill="none" stroke="#232F3E" stroke-width="2.5" marker-end="url(#a-main)" stroke-linejoin="round"/>
+<path d="M1150,225 L1185,225" fill="none" stroke="#232F3E" stroke-width="2.5" marker-end="url(#a-main)" stroke-linejoin="round"/>
+<path d="M1150,330 L1185,330" fill="none" stroke="#232F3E" stroke-width="2.5" marker-end="url(#a-main)" stroke-linejoin="round"/>
+<path d="M1150,392 L1495,392" fill="none" stroke="#8A94A0" stroke-width="2.0" stroke-dasharray="8 5" marker-end="url(#a-alt)" stroke-linejoin="round"/>
+<path d="M1120,400 L1120,500 L1495,500" fill="none" stroke="#8A94A0" stroke-width="2.0" stroke-dasharray="8 5" marker-end="url(#a-alt)" stroke-linejoin="round"/>
+<path d="M1100,165 L1100,140 L1610,140 L1610,193" fill="none" stroke="#8A94A0" stroke-width="2.0" stroke-dasharray="8 5" marker-end="url(#a-alt)" stroke-linejoin="round"/>
+<path d="M445,750 L495,750" fill="none" stroke="#232F3E" stroke-width="2.5" marker-end="url(#a-main)" stroke-linejoin="round"/>
+<path d="M685,750 L735,750" fill="none" stroke="#232F3E" stroke-width="2.5" marker-end="url(#a-main)" stroke-linejoin="round"/>
+<path d="M925,750 L975,750" fill="none" stroke="#232F3E" stroke-width="2.5" marker-end="url(#a-main)" stroke-linejoin="round"/>
+<path d="M1070,713 L1070,400" fill="none" stroke="#232F3E" stroke-width="2.5" marker-end="url(#a-main)" stroke-linejoin="round"/>
+<path d="M1310,713 L1310,580 L1095,580 L1095,400" fill="none" stroke="#8A94A0" stroke-width="2.0" stroke-dasharray="8 5" marker-end="url(#a-alt)" stroke-linejoin="round"/>
+<path d="M590,787 L590,850 L1310,850 L1310,787" fill="none" stroke="#8A94A0" stroke-width="2.0" stroke-dasharray="8 5" marker-end="url(#a-alt)" stroke-linejoin="round"/>
+<path d="M1465,750 L1405,750" fill="none" stroke="#8A94A0" stroke-width="2.0" stroke-dasharray="8 5" marker-end="url(#a-alt)" stroke-linejoin="round"/>
+<rect x="565" y="213" width="65.0" height="16" fill="#ffffff" fill-opacity="0.92"/>
+<text x="568" y="225" font-size="11" fill="#545B64" text-anchor="start">/api/auth*</text>
+<rect x="795" y="213" width="76.4" height="16" fill="#ffffff" fill-opacity="0.92"/>
+<text x="798" y="225" font-size="11" fill="#545B64" text-anchor="start">/api/orders*</text>
+<rect x="1025" y="213" width="116.3" height="16" fill="#ffffff" fill-opacity="0.92"/>
+<text x="1028" y="225" font-size="11" fill="#545B64" text-anchor="start">/api/notifications*</text>
+<rect x="795" y="383" width="65.0" height="16" fill="#ffffff" fill-opacity="0.92"/>
+<text x="798" y="395" font-size="11" fill="#545B64" text-anchor="start">DNS lookup</text>
+<rect x="595.2" y="450" width="53.6" height="16" fill="#ffffff" fill-opacity="0.92"/>
+<text x="622" y="462" font-size="11" fill="#545B64" text-anchor="middle">A record</text>
+<rect x="931.2" y="450" width="53.6" height="16" fill="#ffffff" fill-opacity="0.92"/>
+<text x="958" y="462" font-size="11" fill="#545B64" text-anchor="middle">A record</text>
+<rect x="1000.0" y="548" width="65.0" height="16" fill="#ffffff" fill-opacity="0.92"/>
+<text x="1062" y="560" font-size="11" fill="#545B64" text-anchor="end">pull image</text>
+<rect x="1100" y="560" width="104.9" height="16" fill="#ffffff" fill-opacity="0.92"/>
+<text x="1103" y="572" font-size="11" fill="#545B64" text-anchor="start">shift ALB traffic</text>
+<rect x="1054.75" y="830" width="150.5" height="16" fill="#ffffff" fill-opacity="0.92"/>
+<text x="1130" y="842" font-size="11" fill="#545B64" text-anchor="middle">deploy: appspec + taskdef</text>
+<rect x="1250.45" y="398" width="139.1" height="16" fill="#ffffff" fill-opacity="0.92"/>
+<text x="1320" y="410" font-size="11" fill="#545B64" text-anchor="middle">GetSecretValue at start</text>
+<rect x="1232.6" y="480" width="144.8" height="16" fill="#ffffff" fill-opacity="0.92"/>
+<text x="1305" y="492" font-size="11" fill="#545B64" text-anchor="middle">sidecar daemon, UDP 2000</text>
+<rect x="1256.1" y="122" width="87.8" height="16" fill="#ffffff" fill-opacity="0.92"/>
+<text x="1300" y="134" font-size="11" fill="#545B64" text-anchor="middle">logs + metrics</text>
+<text x="572" y="192" font-size="11" font-style="italic" fill="#687078">capacity: FARGATE + FARGATE_SPOT</text>
+<text x="572" y="208" font-size="11" font-style="italic" fill="#687078">tasks run in private subnets (awsvpc)</text>
+<rect x="10.0" y="281.0" width="110" height="58" rx="7" fill="#ffffff" stroke="#9AA5B1" stroke-width="1.5"/>
+<g transform="translate(18.0,293) scale(0.85)"><rect width="40" height="40" rx="5" fill="#232F3E"/><g fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="20" cy="13" r="5.5"/><path d="M8 33c0-7 5-11 12-11s12 4 12 11z"/></g></g>
+<text x="59.0" y="307" font-size="12.5" font-weight="bold" fill="#232F3E">Users</text>
+<text x="59.0" y="323" font-size="10.5" fill="#687078">browser</text>
+<rect x="169.0" y="273.0" width="210" height="74" rx="7" fill="#ffffff" stroke="#9AA5B1" stroke-width="1.5"/>
+<g transform="translate(177.0,293) scale(0.85)"><rect width="40" height="40" rx="5" fill="#8C4FFF"/><g fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="20" cy="20" r="3"/><circle cx="9" cy="10" r="3"/><circle cx="9" cy="30" r="3"/><circle cx="31" cy="10" r="3"/><circle cx="31" cy="30" r="3"/><path d="M12 11l5 7M12 29l5-7M28 11l-5 7M28 29l-5-7"/></g></g>
+<text x="218.0" y="295" font-size="12.5" font-weight="bold" fill="#232F3E">Application Load Balancer</text>
+<text x="218.0" y="311" font-size="10.5" fill="#687078">path rules on :80 / :443</text>
+<text x="218.0" y="324" font-size="10.5" fill="#687078">blue + green target groups</text>
+<rect x="455.0" y="253.0" width="210" height="74" rx="7" fill="#ffffff" stroke="#9AA5B1" stroke-width="1.5"/>
+<g transform="translate(463.0,273) scale(0.85)"><rect width="40" height="40" rx="5" fill="#ED7100"/><g fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="9" width="10" height="9"/><rect x="22" y="9" width="10" height="9"/><rect x="8" y="22" width="10" height="9"/><rect x="22" y="22" width="10" height="9"/></g></g>
+<text x="504.0" y="275" font-size="12.5" font-weight="bold" fill="#232F3E">Auth service</text>
+<text x="504.0" y="291" font-size="10.5" fill="#687078">Fargate, port 3000</text>
+<text x="504.0" y="304" font-size="10.5" fill="#687078">+ X-Ray daemon sidecar</text>
+<rect x="685.0" y="253.0" width="210" height="74" rx="7" fill="#ffffff" stroke="#9AA5B1" stroke-width="1.5"/>
+<g transform="translate(693.0,273) scale(0.85)"><rect width="40" height="40" rx="5" fill="#ED7100"/><g fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="9" width="10" height="9"/><rect x="22" y="9" width="10" height="9"/><rect x="8" y="22" width="10" height="9"/><rect x="22" y="22" width="10" height="9"/></g></g>
+<text x="734.0" y="275" font-size="12.5" font-weight="bold" fill="#232F3E">Orders service</text>
+<text x="734.0" y="291" font-size="10.5" fill="#687078">Fargate, port 3000</text>
+<text x="734.0" y="304" font-size="10.5" fill="#687078">+ X-Ray daemon sidecar</text>
+<rect x="915.0" y="253.0" width="210" height="74" rx="7" fill="#ffffff" stroke="#9AA5B1" stroke-width="1.5"/>
+<g transform="translate(923.0,273) scale(0.85)"><rect width="40" height="40" rx="5" fill="#ED7100"/><g fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="9" width="10" height="9"/><rect x="22" y="9" width="10" height="9"/><rect x="8" y="22" width="10" height="9"/><rect x="22" y="22" width="10" height="9"/></g></g>
+<text x="964.0" y="275" font-size="12.5" font-weight="bold" fill="#232F3E">Notifications service</text>
+<text x="964.0" y="291" font-size="10.5" fill="#687078">Fargate, port 3000</text>
+<text x="964.0" y="304" font-size="10.5" fill="#687078">+ X-Ray daemon sidecar</text>
+<rect x="685.0" y="433.0" width="210" height="74" rx="7" fill="#ffffff" stroke="#9AA5B1" stroke-width="1.5"/>
+<g transform="translate(693.0,453) scale(0.85)"><rect width="40" height="40" rx="5" fill="#8C4FFF"/><g fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M20 34s-9-8-9-16a9 9 0 0 1 18 0c0 8-9 16-9 16z"/><circle cx="20" cy="18" r="3.5"/></g></g>
+<text x="734.0" y="455" font-size="12.5" font-weight="bold" fill="#232F3E">AWS Cloud Map</text>
+<text x="734.0" y="471" font-size="10.5" fill="#687078">private DNS shop.local</text>
+<text x="734.0" y="484" font-size="10.5" fill="#687078">A records, TTL 10 s</text>
+<rect x="1185.0" y="188.0" width="210" height="74" rx="7" fill="#ffffff" stroke="#9AA5B1" stroke-width="1.5"/>
+<g transform="translate(1193.0,208) scale(0.85)"><rect width="40" height="40" rx="5" fill="#C925D1"/><g fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="20" cy="11" rx="10" ry="4"/><path d="M10 11v18c0 2.2 4.5 4 10 4s10-1.8 10-4V11"/><path d="M22 15l-4 7h4l-3 8"/></g></g>
+<text x="1234.0" y="210" font-size="12.5" font-weight="bold" fill="#232F3E">ElastiCache Redis</text>
+<text x="1234.0" y="226" font-size="10.5" fill="#687078">shared session cache</text>
+<text x="1234.0" y="239" font-size="10.5" fill="#687078">TLS + AUTH token</text>
+<rect x="1185.0" y="293.0" width="210" height="74" rx="7" fill="#ffffff" stroke="#9AA5B1" stroke-width="1.5"/>
+<g transform="translate(1193.0,313) scale(0.85)"><rect width="40" height="40" rx="5" fill="#C925D1"/><g fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="20" cy="11" rx="10" ry="4"/><path d="M10 11v18c0 2.2 4.5 4 10 4s10-1.8 10-4V11M10 20c0 2.2 4.5 4 10 4s10-1.8 10-4"/></g></g>
+<text x="1234.0" y="315" font-size="12.5" font-weight="bold" fill="#232F3E">RDS PostgreSQL</text>
+<text x="1234.0" y="331" font-size="10.5" fill="#687078">schema per service</text>
+<text x="1234.0" y="344" font-size="10.5" fill="#687078">credentials from Secrets</text>
+<rect x="1495.0" y="193.0" width="230" height="74" rx="7" fill="#ffffff" stroke="#9AA5B1" stroke-width="1.5"/>
+<g transform="translate(1503.0,213) scale(0.85)"><rect width="40" height="40" rx="5" fill="#E7157B"/><g fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="20" cy="21" r="11"/><path d="M20 14v7l5 3M9 8l5-3M31 8l-5-3"/></g></g>
+<text x="1544.0" y="215" font-size="12.5" font-weight="bold" fill="#232F3E">CloudWatch</text>
+<text x="1544.0" y="231" font-size="10.5" fill="#687078">logs + Container Insights</text>
+<text x="1544.0" y="244" font-size="10.5" fill="#687078">alarms: 5xx, unhealthy</text>
+<rect x="1495.0" y="355.0" width="230" height="74" rx="7" fill="#ffffff" stroke="#9AA5B1" stroke-width="1.5"/>
+<g transform="translate(1503.0,375) scale(0.85)"><rect width="40" height="40" rx="5" fill="#DD344C"/><g fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="14" cy="20" r="6"/><path d="M20 20h14M30 20v6M25 20v4"/></g></g>
+<text x="1544.0" y="377" font-size="12.5" font-weight="bold" fill="#232F3E">Secrets Manager</text>
+<text x="1544.0" y="393" font-size="10.5" fill="#687078">DB creds, Redis token</text>
+<text x="1544.0" y="406" font-size="10.5" fill="#687078">API keys, internal key</text>
+<rect x="1495.0" y="463.0" width="230" height="74" rx="7" fill="#ffffff" stroke="#9AA5B1" stroke-width="1.5"/>
+<g transform="translate(1503.0,483) scale(0.85)"><rect width="40" height="40" rx="5" fill="#3B48CC"/><g fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="18" r="9"/><path d="M25 25l9 9M14 14l8 8M22 14l-8 8"/></g></g>
+<text x="1544.0" y="485" font-size="12.5" font-weight="bold" fill="#232F3E">AWS X-Ray</text>
+<text x="1544.0" y="501" font-size="10.5" fill="#687078">traces and service map</text>
+<text x="1544.0" y="514" font-size="10.5" fill="#687078">ALB &gt; orders &gt; auth, notify</text>
+<rect x="255.0" y="713.0" width="190" height="74" rx="7" fill="#ffffff" stroke="#9AA5B1" stroke-width="1.5"/>
+<g transform="translate(263.0,733) scale(0.85)"><rect width="40" height="40" rx="5" fill="#232F3E"/><g fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="10" r="3"/><circle cx="12" cy="30" r="3"/><circle cx="28" cy="16" r="3"/><path d="M12 13v14M28 19c0 6-8 5-16 8"/></g></g>
+<text x="304.0" y="735" font-size="12.5" font-weight="bold" fill="#232F3E">GitHub repository</text>
+<text x="304.0" y="751" font-size="10.5" fill="#687078">CodeStar connection</text>
+<text x="304.0" y="764" font-size="10.5" fill="#687078">push to main</text>
+<rect x="495.0" y="713.0" width="190" height="74" rx="7" fill="#ffffff" stroke="#9AA5B1" stroke-width="1.5"/>
+<g transform="translate(503.0,733) scale(0.85)"><rect width="40" height="40" rx="5" fill="#3B48CC"/><g fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="14" width="8" height="12"/><rect x="16" y="14" width="8" height="12"/><rect x="27" y="14" width="8" height="12"/><path d="M13 20h3M24 20h3"/></g></g>
+<text x="544.0" y="735" font-size="12.5" font-weight="bold" fill="#232F3E">CodePipeline</text>
+<text x="544.0" y="751" font-size="10.5" fill="#687078">Source, Build, Deploy</text>
+<text x="544.0" y="764" font-size="10.5" fill="#687078">deploy action per service</text>
+<rect x="735.0" y="713.0" width="190" height="74" rx="7" fill="#ffffff" stroke="#9AA5B1" stroke-width="1.5"/>
+<g transform="translate(743.0,733) scale(0.85)"><rect width="40" height="40" rx="5" fill="#3B48CC"/><g fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M10 31l12-12M17 9l12 12-4 4-12-12z"/></g></g>
+<text x="784.0" y="735" font-size="12.5" font-weight="bold" fill="#232F3E">CodeBuild</text>
+<text x="784.0" y="751" font-size="10.5" fill="#687078">docker build + tests</text>
+<text x="784.0" y="764" font-size="10.5" fill="#687078">push images, emit appspec</text>
+<rect x="975.0" y="713.0" width="190" height="74" rx="7" fill="#ffffff" stroke="#9AA5B1" stroke-width="1.5"/>
+<g transform="translate(983.0,733) scale(0.85)"><rect width="40" height="40" rx="5" fill="#ED7100"/><g fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M8 15l12-7 12 7v12l-12 7-12-7z"/><path d="M8 15l12 7 12-7M20 22v12"/></g></g>
+<text x="1024.0" y="735" font-size="12.5" font-weight="bold" fill="#232F3E">Amazon ECR</text>
+<text x="1024.0" y="751" font-size="10.5" fill="#687078">3 private repositories</text>
+<text x="1024.0" y="764" font-size="10.5" fill="#687078">scan on push</text>
+<rect x="1215.0" y="713.0" width="190" height="74" rx="7" fill="#ffffff" stroke="#9AA5B1" stroke-width="1.5"/>
+<g transform="translate(1223.0,733) scale(0.85)"><rect width="40" height="40" rx="5" fill="#3B48CC"/><g fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M20 8v17M12 18l8 8 8-8M9 32h22"/></g></g>
+<text x="1264.0" y="735" font-size="12.5" font-weight="bold" fill="#232F3E">CodeDeploy</text>
+<text x="1264.0" y="751" font-size="10.5" fill="#687078">ECS blue/green</text>
+<text x="1264.0" y="764" font-size="10.5" fill="#687078">canary, auto rollback</text>
+<rect x="1465.0" y="713.0" width="190" height="74" rx="7" fill="#ffffff" stroke="#9AA5B1" stroke-width="1.5"/>
+<g transform="translate(1473.0,733) scale(0.85)"><rect width="40" height="40" rx="5" fill="#E7157B"/><g fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="20" cy="21" r="11"/><path d="M20 14v7l5 3M9 8l5-3M31 8l-5-3"/></g></g>
+<text x="1514.0" y="735" font-size="12.5" font-weight="bold" fill="#232F3E">CloudWatch alarms</text>
+<text x="1514.0" y="751" font-size="10.5" fill="#687078">target group 5xx</text>
+<text x="1514.0" y="764" font-size="10.5" fill="#687078">unhealthy hosts</text>
+<circle cx="147" cy="310" r="11" fill="#232F3E" stroke="#ffffff" stroke-width="2"/>
+<text x="147" y="314" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle">1</text>
+<circle cx="340" cy="150" r="11" fill="#232F3E" stroke="#ffffff" stroke-width="2"/>
+<text x="340" y="154" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle">2</text>
+<circle cx="790" cy="350" r="11" fill="#232F3E" stroke="#ffffff" stroke-width="2"/>
+<text x="790" y="354" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle">3</text>
+<circle cx="1167" cy="225" r="11" fill="#232F3E" stroke="#ffffff" stroke-width="2"/>
+<text x="1167" y="229" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle">4</text>
+<circle cx="950" cy="750" r="11" fill="#232F3E" stroke="#ffffff" stroke-width="2"/>
+<text x="950" y="754" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle">5</text>
+<circle cx="800" cy="850" r="11" fill="#232F3E" stroke="#ffffff" stroke-width="2"/>
+<text x="800" y="854" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle">6</text>
+<circle cx="1095" cy="500" r="11" fill="#232F3E" stroke="#ffffff" stroke-width="2"/>
+<text x="1095" y="504" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle">7</text>
+<circle cx="1435" cy="750" r="11" fill="#232F3E" stroke="#ffffff" stroke-width="2"/>
+<text x="1435" y="754" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle">8</text>
+<rect x="20" y="910" width="600" height="250" rx="8" fill="#ffffff" stroke="#9AA5B1"/>
+<text x="32" y="932" font-size="13" font-weight="bold" fill="#232F3E">Request and deployment flow</text>
+<circle cx="40" cy="951" r="8.5" fill="#232F3E"/>
+<text x="40" y="955" font-size="9.5" font-weight="bold" fill="#ffffff" text-anchor="middle">1</text>
+<text x="58" y="955" font-size="11.5" fill="#232F3E">A client calls the ALB; one load balancer fronts all three services</text>
+<circle cx="40" cy="972" r="8.5" fill="#232F3E"/>
+<text x="40" y="976" font-size="9.5" font-weight="bold" fill="#ffffff" text-anchor="middle">2</text>
+<text x="58" y="976" font-size="11.5" fill="#232F3E">Path rules forward /api/auth*, /api/orders*, /api/notifications*</text>
+<circle cx="40" cy="993" r="8.5" fill="#232F3E"/>
+<text x="40" y="997" font-size="9.5" font-weight="bold" fill="#ffffff" text-anchor="middle">3</text>
+<text x="58" y="997" font-size="11.5" fill="#232F3E">Orders resolves auth.shop.local through Cloud Map, calls a task IP</text>
+<circle cx="40" cy="1014" r="8.5" fill="#232F3E"/>
+<text x="40" y="1018" font-size="9.5" font-weight="bold" fill="#ffffff" text-anchor="middle">4</text>
+<text x="58" y="1018" font-size="11.5" fill="#232F3E">Auth stores the session in Redis; every Orders task reads it there</text>
+<circle cx="40" cy="1035" r="8.5" fill="#232F3E"/>
+<text x="40" y="1039" font-size="9.5" font-weight="bold" fill="#ffffff" text-anchor="middle">5</text>
+<text x="58" y="1039" font-size="11.5" fill="#232F3E">CodeBuild builds the images and pushes them to ECR (scan on push)</text>
+<circle cx="40" cy="1056" r="8.5" fill="#232F3E"/>
+<text x="40" y="1060" font-size="9.5" font-weight="bold" fill="#ffffff" text-anchor="middle">6</text>
+<text x="58" y="1060" font-size="11.5" fill="#232F3E">CodePipeline gives appspec + task definition to CodeDeploy</text>
+<circle cx="40" cy="1077" r="8.5" fill="#232F3E"/>
+<text x="40" y="1081" font-size="9.5" font-weight="bold" fill="#ffffff" text-anchor="middle">7</text>
+<text x="58" y="1081" font-size="11.5" fill="#232F3E">CodeDeploy starts a green task set and shifts ALB traffic (canary)</text>
+<circle cx="40" cy="1098" r="8.5" fill="#232F3E"/>
+<text x="40" y="1102" font-size="9.5" font-weight="bold" fill="#ffffff" text-anchor="middle">8</text>
+<text x="58" y="1102" font-size="11.5" fill="#232F3E">A CloudWatch alarm during the shift triggers automatic rollback</text>
+<line x1="32" y1="1142" x2="64" y2="1142" stroke="#232F3E" stroke-width="2.5"/>
+<text x="72" y="1146" font-size="11" fill="#545B64">request / data path</text>
+<line x1="170" y1="1142" x2="202" y2="1142" stroke="#8A94A0" stroke-width="2" stroke-dasharray="8 5"/>
+<text x="210" y="1146" font-size="11" fill="#545B64">deploy, secrets, tracing</text>
+<rect x="640" y="910" width="560" height="250" rx="8" fill="#ffffff" stroke="#9AA5B1"/>
+<text x="652" y="932" font-size="13" font-weight="bold" fill="#232F3E">Security and IAM</text>
+<text x="656" y="959" font-size="12" fill="#545B64">Execution role</text>
+<text x="840" y="959" font-size="12" font-weight="bold" fill="#232F3E">ECR pull, logs, only the task&#x27;s secrets</text>
+<rect x="648" y="968" width="544" height="22" fill="#F3F5F7"/>
+<text x="656" y="984" font-size="12" fill="#545B64">Task role</text>
+<text x="840" y="984" font-size="12" font-weight="bold" fill="#232F3E">X-Ray write only</text>
+<text x="656" y="1009" font-size="12" fill="#545B64">Secrets Manager</text>
+<text x="840" y="1009" font-size="12" font-weight="bold" fill="#232F3E">DB creds, Redis token, API keys</text>
+<rect x="648" y="1018" width="544" height="22" fill="#F3F5F7"/>
+<text x="656" y="1034" font-size="12" fill="#545B64">Injection</text>
+<text x="840" y="1034" font-size="12" font-weight="bold" fill="#232F3E">task definition secrets: valueFrom</text>
+<text x="656" y="1059" font-size="12" fill="#545B64">Security groups</text>
+<text x="840" y="1059" font-size="12" font-weight="bold" fill="#232F3E">:3000 from the ALB and from tasks</text>
+<rect x="648" y="1068" width="544" height="22" fill="#F3F5F7"/>
+<text x="656" y="1084" font-size="12" fill="#545B64">Subnets</text>
+<text x="840" y="1084" font-size="12" font-weight="bold" fill="#232F3E">tasks, RDS and Redis are private</text>
+<text x="656" y="1109" font-size="12" fill="#545B64">ECR</text>
+<text x="840" y="1109" font-size="12" font-weight="bold" fill="#232F3E">private repos, scan on push</text>
+<rect x="648" y="1118" width="544" height="22" fill="#F3F5F7"/>
+<text x="656" y="1134" font-size="12" fill="#545B64">Internal API</text>
+<text x="840" y="1134" font-size="12" font-weight="bold" fill="#232F3E">/internal/* not routed by ALB, key header</text>
+<rect x="1220" y="910" width="540" height="250" rx="8" fill="#ffffff" stroke="#9AA5B1"/>
+<text x="1232" y="932" font-size="13" font-weight="bold" fill="#232F3E">Deployment and observability</text>
+<circle cx="1240" cy="958" r="2.6" fill="#ED7100"/>
+<text x="1252" y="962" font-size="12" fill="#232F3E">Blue/green by CodeDeploy, canary 10% then 100%</text>
+<circle cx="1240" cy="985" r="2.6" fill="#ED7100"/>
+<text x="1252" y="989" font-size="12" fill="#232F3E">Automatic rollback on failure or alarm</text>
+<circle cx="1240" cy="1012" r="2.6" fill="#ED7100"/>
+<text x="1252" y="1016" font-size="12" fill="#232F3E">Stateless tasks: sessions live in Redis</text>
+<circle cx="1240" cy="1039" r="2.6" fill="#ED7100"/>
+<text x="1252" y="1043" font-size="12" fill="#232F3E">Service discovery: Cloud Map DNS, TTL 10 s</text>
+<circle cx="1240" cy="1066" r="2.6" fill="#ED7100"/>
+<text x="1252" y="1070" font-size="12" fill="#232F3E">Fargate and Fargate Spot capacity providers</text>
+<circle cx="1240" cy="1093" r="2.6" fill="#ED7100"/>
+<text x="1252" y="1097" font-size="12" fill="#232F3E">X-Ray daemon sidecar, service map</text>
+<circle cx="1240" cy="1120" r="2.6" fill="#ED7100"/>
+<text x="1252" y="1124" font-size="12" fill="#232F3E">Target tracking auto scaling on CPU</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo5OTY5Yzc2NS00MzgyLTQ2YjUtYjdkYy1jMTdlMDIzOGNhMTUAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaHXiysRYURj+SGxUlOOY4N8AAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo0NmJhZjRmYy1lNTJjLTRiZDUtOGZmNy04ZmQxN2FjYzgxNGNscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoZYoZ53sjR4uPOir6IP9R9wAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggIBHUX1HB3Fafr2211ww2vj2+jphumDrSziof90gSmXWkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaAZGWJslHT6kmm2SY/7XpwUAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYILFOZI2Vc+5nlcaZ3RkfncHZ49v3X2W6X6x2U+xu2n/8ZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GWuLZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjk5NjljNzY1LTQzODItNDZiNS1iN2RjLWMxN2UwMjM4Y2ExNS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjk0NmI2NjliLTdmYWMtNGEzNi1iYmUyLWVjNWNjOTU5NTg5MHJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCAgEdRfUcHcVp+vbbXXDDa+Pb6OmG6YOtLOKh/3SBKZdaJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggDHjtzRDluwVDpvZTiZsJdne+pNNnPSdq06g8HClwpsmiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggap2Yxoi8gMBj47XJqgvrJ2tzU1qozkF4VTIBsKeShiV0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQFkqjW0K1l393wP+nj8HVxpv1khu5/jkhmgnmDx7We2kVNMecdLQa8YymSM2c5FFrYsoBcSOGLJb0YKQxCU0HXc=</c2pa:manifest></metadata></svg>
